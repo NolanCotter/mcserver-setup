@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "A friendly cross-platform Minecraft server setup TUI"
 license = "MIT"
-repository = "https://github.com/REPLACE_WITH_YOUR_USERNAME/mcserver-setup"
+repository = "https://github.com/NolanCotter/mcserver-setup"
 
 [dependencies]
 anyhow = "1.0"
